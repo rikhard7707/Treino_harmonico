@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="author" content="Seu nome" />
+  <meta name="description" content="Harmônico — treino do campo harmônico maior." />
+  <title>Harmônico</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="brand-row">
+        <img src="icon.png" alt="Ícone do app" class="app-icon" />
+        <div>
+          <h1>Harmônico</h1>
+          <p>Treino do campo harmônico maior em 12 tons, com 7 graus por tom e até 3 erros.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="pill" id="scoreBox">Pontos: 0</div>
+        <div class="pill" id="errorBox">Erros: 0 / 3</div>
+        <div class="pill" id="phaseBox">Tom: Dó maior</div>
+        <div class="pill" id="stepBox">Grau 1 de 7</div>
+      </div>
+
+      <div class="progress"><div class="bar" id="bar"></div></div>
+
+      <div class="question" id="question">Clique em iniciar para começar.</div>
+      <div class="answers" id="answers"></div>
+      <div class="msg" id="msg"></div>
+
+      <div class="footer">
+        <div>Autoria: Ricardo Adorno de Ataíde.</div>
+        <div><button id="restartBtn">Reiniciar</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
